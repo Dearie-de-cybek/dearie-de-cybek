@@ -1,117 +1,88 @@
+<!--
+  ===================================================================
+  Dearie Eburu — GitHub Profile README  (Demon Slayer / wisteria theme)
+  -------------------------------------------------------------------
+  To use: create a public repo named exactly after your GitHub username,
+  drop this README.md and the /assets folder at its root, then commit.
+  GitHub renders the /assets SVGs (with their CSS animation: falling
+  sakura, swaying wisteria, flame, EQ bars) via its camo proxy.
+
+  TODO before you ship — search "TODO:" below:
+    • GitHub username  (placeholders use "dearie")
+    • LinkedIn / X handles + email
+  Telemetry + Word of the Day refresh DAILY via GitHub Actions
+  (.github/workflows/daily-quote.yml): the proverb rotates and the stats
+  (stars / commits / PRs / issues / reviews / top languages / streak /
+  activity) are fetched LIVE from the GitHub API. Set GH_USER in that
+  workflow to the real username and enable Actions. Until then telemetry
+  shows placeholder numbers.
+  ===================================================================
+-->
+
+<!-- ============================ HERO ============================ -->
 <div align="center">
 
-```
-╔══════════════════════════════════════════╗
-║  SUBJECT 0001                            ║
-║                                          ║
-║  D E A R I E   E B U R U                 ║
-║  ──────                                  ║
-║  full-stack developer / interface eng.   ║
-║                                          ║
-║  Observe. Calculate. Execute._           ║
-╚══════════════════════════════════════════╝
-```
+<img src="assets/hero.svg" width="100%" alt="Dearie — full-stack developer & interface artisan" />
 
-<img src="https://komarev.com/ghpvc/?username=dearie-de-cybek&style=flat-square&color=b3202a&label=OBSERVED&labelColor=0b0b0c" alt="views" />
-<img src="https://img.shields.io/badge/STATUS-AVAILABLE-d6d6d8?style=flat-square&labelColor=0b0b0c" alt="available" />
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<!-- TODO: replace "dearie" with your real GitHub username -->
+<img src="https://komarev.com/ghpvc/?username=dearie-de-cybek&style=flat-square&color=f48fb1&label=PROFILE+VIEWS" alt="views" />
+<img src="https://img.shields.io/badge/%E7%B7%8F%E9%9B%86%E4%B8%AD-TOTAL_CONCENTRATION-e8a86a?style=flat-square&labelColor=15111a" alt="total concentration" />
+<img src="https://img.shields.io/badge/●_open_to_missions-8fc07a?style=flat-square&labelColor=15111a" alt="" />
 
 </div>
 
----
+<!-- ============================ ABOUT ============================ -->
+<img src="assets/about.svg" width="100%" alt="About — slayer profile" />
 
-### `01` PROFILE
+<!-- ============================ SECTORS ============================ -->
+<img src="assets/sectors.svg" width="100%" alt="Sectors — where I fight" />
 
-```
-ROLE        Full-stack developer
-METHOD      Quiet execution. No wasted motion.
-PRINCIPLE   Everything is a tool. Use it precisely.
-STATUS      Available for work
-```
+<!-- ============================ ARSENAL ============================ -->
+<img src="assets/arsenal.svg" width="100%" alt="Arsenal — blades & breathing" />
 
----
+<!-- ======================= INTERMISSION ======================= -->
+<img src="assets/intermission.svg" width="100%" alt="Never stop. Keep moving forward." />
 
-### `02` SECTORS
+<!-- ============================ TELEMETRY ============================ -->
+<img src="assets/telemetry.svg" width="100%" alt="Telemetry — GitHub stats, streak, languages, activity" />
 
-| A · INTERFACE | B · SERVER | C · DELIVERY |
-| :-- | :-- | :-- |
-| Layout, motion, accessibility. Fast, precise, no visible seams. | APIs, auth, data models. Predictable under load. | CI, deploys, observability. Nothing ships by accident. |
+<!-- This card is rendered from LIVE GitHub data by the daily Action:
+     stars / commits / PRs / issues / reviews / top languages (with real
+     GitHub colors) / current streak / contribution activity, all fetched
+     via GraphQL. Set GH_USER in the workflow to populate it. -->
 
----
+<!-- ========================= MISSION BOARD ========================= -->
+<img src="assets/mission.svg" width="100%" alt="Mission Board — objectives this arc" />
 
-### `03` ARSENAL
+<!-- ========================= CROW RADIO ========================= -->
+<!-- Animated now-playing card; clicking opens the track on Spotify.
+     Swap the href for any track/playlist/album URL you like. -->
+<a href="https://open.spotify.com/album/7usQiUfbKEGY1rJ8h4RMM8">
+  <img src="assets/radio.svg" width="100%" alt="Crow Radio — now playing: Gurenge by LiSA (click to open on Spotify)" />
+</a>
 
-<img src="https://img.shields.io/badge/TypeScript-121214?style=flat-square&logo=typescript&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/React-121214?style=flat-square&logo=react&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/Next.js-121214?style=flat-square&logo=nextdotjs&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/Tailwind-121214?style=flat-square&logo=tailwindcss&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/Node.js-121214?style=flat-square&logo=nodedotjs&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/PostgreSQL-121214?style=flat-square&logo=postgresql&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/Docker-121214?style=flat-square&logo=docker&logoColor=d6d6d8" />
-<img src="https://img.shields.io/badge/Git-121214?style=flat-square&logo=git&logoColor=d6d6d8" />
+<!-- ====================== WORD OF THE DAY ====================== -->
+<!-- assets/quote.svg is regenerated every day by
+     .github/workflows/daily-quote.yml — a new Japanese proverb each day.
+     Just enable Actions on the repo (Settings ▸ Actions ▸ Allow). -->
+<img src="assets/quote.svg" width="100%" alt="Word of the Day — a Japanese proverb, refreshed daily" />
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
-
-> **Win without being seen.**
-
-</div>
-
----
-
-### `04` TELEMETRY
+<!-- ============================ CONNECT ============================ -->
+<img src="assets/connect_head.svg" width="100%" alt="Crow — connect" />
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=dearie-de-cybek&show_icons=true&hide_border=true&bg_color=0b0b0c&title_color=b3202a&text_color=d6d6d8&icon_color=b3202a&ring_color=b3202a" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dearie-de-cybek&layout=compact&hide_border=true&bg_color=0b0b0c&title_color=b3202a&text_color=d6d6d8" />
-
-<img src="https://streak-stats.demolab.com?user=dearie-de-cybek&hide_border=true&background=0b0b0c&ring=b3202a&fire=b3202a&currStreakLabel=d6d6d8&sideLabels=6e6e76&currStreakNum=d6d6d8&sideNums=d6d6d8&dates=6e6e76" />
-
-</div>
-
----
-
-### `05` OBJECTIVES
-
-- [x] ~~Establish the foundation~~
-- [ ] Ship the current build
-- [ ] Reduce dependencies
-- [ ] Raise the standard
-
----
-
-### `06` NOW PLAYING
-
-```
-▶ Caste Room — ZAQ
-```
-
----
-
-### `07` DAILY MAXIM
-
-<div align="center">
-
-**能ある鷹は爪を隠す**
-
-*A capable hawk hides its talons.*
+<!-- TODO: replace handles + email with your real ones -->
+<a href="https://github.com/dearie-de-cybek"><img src="https://img.shields.io/badge/GitHub-15111a?style=for-the-badge&logo=github&logoColor=f48fb1" alt="github" /></a>
+<a href="https://www.linkedin.com/in/dearie-eburu-998a0b391/"><img src="https://img.shields.io/badge/LinkedIn-15111a?style=for-the-badge&logo=linkedin&logoColor=b69ce0" alt="linkedin" /></a>
+<a href="https://x.com/Dearie_de_cybek"><img src="https://img.shields.io/badge/X-15111a?style=for-the-badge&logo=x&logoColor=f1eaef" alt="x" /></a>
+<a href="mailto:eburujacintha@gmail.com"><img src="https://img.shields.io/badge/Email-d76a93?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
 
 </div>
 
----
-
-### `08` CONTACT
-
-<div align="center">
-
-<a href="https://github.com/dearie-de-cybek"><img src="https://img.shields.io/badge/GitHub-121214?style=for-the-badge&logo=github&logoColor=d6d6d8" alt="github" /></a>
-<a href="https://www.linkedin.com/in/dearie-eburu-998a0b391/"><img src="https://img.shields.io/badge/LinkedIn-121214?style=for-the-badge&logo=linkedin&logoColor=d6d6d8" alt="linkedin" /></a>
-<a href="https://x.com/Dearie_de_cybek"><img src="https://img.shields.io/badge/X-121214?style=for-the-badge&logo=x&logoColor=d6d6d8" alt="x" /></a>
-<a href="mailto:eburujacintha@gmail.com"><img src="https://img.shields.io/badge/Email-b3202a?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-
-<br/>
-
-`UNSEEN. UNMATCHED.`
-
-</div>
+<!-- ============================ FOOTER ============================ -->
+<img src="assets/footer.svg" width="100%" alt="Slaying bugs, one commit at a time · from the wisteria garden" />
